@@ -375,10 +375,3 @@ npm run typecheck && npm run lint && npx playwright test
 <sub>Next.js 16 · React 19 · TypeScript · Tailwind 4 · MongoDB · Better Auth · Motion · PWA</sub>
 
 </div>
-
-<!-- rezaian-dev:shared-conventions -->
-
-## Repository conventions
-
-Shared editor, structure, quality and commit guidelines are documented in [CONTRIBUTING.md](CONTRIBUTING.md). Domain-specific content, licenses and existing public link restrictions remain unchanged.
-<!-- /rezaian-dev:shared-conventions -->

@@ -319,6 +319,7 @@
    https://developer.mozilla.org/en-US/docs/Web/CSS/env */
 html {
   scroll-padding-bottom: calc(104px + env(safe-area-inset-bottom, 0px));
+  scrollbar-gutter: stable;
 }
 @media (prefers-reduced-motion: reduce) {
   *,

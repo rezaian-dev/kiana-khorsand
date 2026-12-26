@@ -85,7 +85,7 @@ export function SelectTrigger({
       {children}
       <SelectPrimitive.Icon>
         <ChevronDown
-          className="size-4 motion-safe:transition-transform motion-safe:duration-300 motion-safe:ease-[cubic-bezier(.22,1,.36,1)] group-data-[state=open]:motion-safe:rotate-180"
+          className="size-4"
           aria-hidden="true"
         />
       </SelectPrimitive.Icon>
@@ -105,7 +105,7 @@ export function SelectContent({
         position="popper"
         sideOffset={5}
         className={cn(
-          "z-100 max-h-[min(300px,var(--radix-select-content-available-height))] min-w-(--radix-select-trigger-width) overflow-hidden rounded-[14px] border border-[#e0e1ea] bg-white p-[.3rem] text-[#182039] shadow-(--ar-shadow,0_18px_40px_#13203625) dark:border-[#43455a] dark:bg-[#1b2030] dark:text-[#f1f2fb] dark:[--ar-brand-ink:#cfc6ff] dark:[--ar-brand-soft:rgb(169_155_255/18%)]",
+          "z-100 max-h-[min(300px,var(--radix-select-content-available-height))] min-w-(--radix-select-trigger-width) overflow-hidden overflow-anchor-none rounded-[14px] border border-[#e0e1ea] bg-white p-[.3rem] text-[#182039] shadow-(--ar-shadow,0_18px_40px_#13203625) dark:border-[#43455a] dark:bg-[#1b2030] dark:text-[#f1f2fb] dark:[--ar-brand-ink:#cfc6ff] dark:[--ar-brand-soft:rgb(169_155_255/18%)]",
           className,
         )}
         {...props}
