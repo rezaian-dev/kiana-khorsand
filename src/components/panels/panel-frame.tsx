@@ -1,6 +1,6 @@
 import { BrandMark } from "@/components/shared/brand-mark";
 import Link from "next/link";
-import { PageReveal } from "@/components/layout/page-entrance";
+import { PageReveal } from "@/components/layout/page-reveal";
 import { AccountMenu } from "@/components/layout/account-menu";
 import { panelShellClassName, panelSkipClassName } from "./panel-styles";
 import { signOutAction } from "@/actions/auth";

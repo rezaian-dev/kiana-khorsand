@@ -2,7 +2,7 @@ import {
   siteBadgeClassName,
   siteCardClassName,
 } from "@/components/shared/site-styles";
-import { ScrollReveal } from "@/components/motion/reveal";
+import { ScrollReveal } from "@/components/motion/scroll-reveal";
 import {
   artMediaMaskClassName,
   artSealClassName,

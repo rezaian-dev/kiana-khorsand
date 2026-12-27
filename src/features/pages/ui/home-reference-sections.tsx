@@ -1,7 +1,7 @@
 import { formatNumber } from "@/lib/format";
 import Link from "next/link";
 import type { ReactNode } from "react";
-import { ScrollReveal } from "@/components/motion/reveal";
+import { ScrollReveal } from "@/components/motion/scroll-reveal";
 import { SectionReveal } from "./hero-visuals";
 import {
   publicBlobClassName,

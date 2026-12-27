@@ -29,7 +29,7 @@ import {
   ctaPhotoClassName,
   ctaGlassClassName,
 } from "@/components/shared/cta-photo-styles";
-import { ScrollReveal } from "@/components/motion/reveal";
+import { ScrollReveal } from "@/components/motion/scroll-reveal";
 import Image from "next/image";
 import Link from "next/link";
 import { SiteBreadcrumb } from "@/components/shared/site-breadcrumb";

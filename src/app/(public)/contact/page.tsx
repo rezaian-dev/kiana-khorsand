@@ -22,7 +22,7 @@ import {
 } from "@/components/layout/public-styles";
 import { MotionLink } from "@/components/motion/motion-link";
 
-import { ScrollReveal } from "@/components/motion/reveal";
+import { ScrollReveal } from "@/components/motion/scroll-reveal";
 import Image from "next/image";
 import { SiteBreadcrumb } from "@/components/shared/site-breadcrumb";
 import { getSettings } from "@/features/settings/queries";

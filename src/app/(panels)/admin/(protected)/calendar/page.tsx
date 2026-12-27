@@ -22,7 +22,7 @@ import { setAppointmentStatus } from "@/actions/admin";
 import { CalendarBoard } from "@/features/admin/ui/calendar-board";
 import { PanelHeading, PanelEmpty } from "@/components/panels/panel-heading";
 import { appointmentLabels } from "@/components/panels/labels";
-import { ScrollReveal } from "@/components/motion/reveal";
+import { ScrollReveal } from "@/components/motion/scroll-reveal";
 import { MotionCard } from "@/components/motion/motion-card";
 import { formatDate, formatTime, formatNumber } from "@/lib/format";
 import { dayKey, periodFor, validDayKey } from "@/lib/tehran-calendar";

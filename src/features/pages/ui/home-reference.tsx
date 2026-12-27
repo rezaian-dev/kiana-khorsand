@@ -27,7 +27,7 @@ import {
   ctaPhotoClassName,
   ctaGlassClassName,
 } from "@/components/shared/cta-photo-styles";
-import { ScrollReveal } from "@/components/motion/reveal";
+import { ScrollReveal } from "@/components/motion/scroll-reveal";
 import { MotionLink } from "@/components/motion/motion-link";
 import Image from "next/image";
 import { MessageCircleHeart, Waypoints } from "lucide-react";

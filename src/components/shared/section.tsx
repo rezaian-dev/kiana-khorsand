@@ -4,7 +4,7 @@ import {
   siteGridClassName,
   siteHeadingClassName,
 } from "@/components/shared/site-styles";
-import { ScrollReveal } from "@/components/motion/reveal";
+import { ScrollReveal } from "@/components/motion/scroll-reveal";
 import Image from "next/image";
 import { Prose } from "./prose";
 import type { SectionData } from "@/types/models";

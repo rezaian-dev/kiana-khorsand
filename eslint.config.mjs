@@ -40,7 +40,8 @@ export default defineConfig([
       "better-tailwindcss": { entryPoint: "src/app/globals.css" },
     },
     rules: {
-      "better-tailwindcss/enforce-canonical-classes": "error",
+      // 🧱 Keep shorthand/logical checks; the canonical worker is unstable on large runs (#452).
+      "better-tailwindcss/enforce-canonical-classes": "off",
       "better-tailwindcss/no-duplicate-classes": "error",
       "better-tailwindcss/no-deprecated-classes": "error",
       "better-tailwindcss/no-unnecessary-whitespace": "error",

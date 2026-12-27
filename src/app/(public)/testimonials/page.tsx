@@ -3,7 +3,7 @@ import {
   siteContainerClassName,
   siteGridClassName,
 } from "@/components/shared/site-styles";
-import { ScrollReveal } from "@/components/motion/reveal";
+import { ScrollReveal } from "@/components/motion/scroll-reveal";
 import { pageNumber } from "@/lib/list-search";
 import type { CategorySearchProps } from "@/types/routes";
 import { ListFilter } from "lucide-react";

@@ -4,7 +4,7 @@ import {
 } from "@/components/shared/site-styles";
 import { listAssessments } from "@/features/assessments/queries";
 import { Intro } from "@/components/shared/intro";
-import { ContentCard } from "@/components/shared/card";
+import { ContentCard } from "@/components/shared/content-card";
 import { formatNumber } from "@/lib/format";
 import { labels } from "@/lib/labels";
 import { publicMetadata } from "@/lib/public-metadata";

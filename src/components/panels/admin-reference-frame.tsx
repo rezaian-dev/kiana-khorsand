@@ -1,4 +1,4 @@
-import { PageReveal } from "@/components/layout/page-entrance";
+import { PageReveal } from "@/components/layout/page-reveal";
 import { ThemeToggle } from "@/components/theme-toggle";
 import { AccountMenu } from "@/components/layout/account-menu";
 import {

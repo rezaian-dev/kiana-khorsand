@@ -3,7 +3,7 @@
 import { siteGridClassName } from "@/components/shared/site-styles";
 
 import { AnimatePresence, m } from "motion/react";
-import { ContentCard } from "@/components/shared/card";
+import { ContentCard } from "@/components/shared/content-card";
 
 import {
   hoverLift,

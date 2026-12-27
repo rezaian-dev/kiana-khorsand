@@ -2,7 +2,7 @@ import {
   siteContainerClassName,
   siteHeadingClassName,
 } from "@/components/shared/site-styles";
-import { ScrollReveal } from "@/components/motion/reveal";
+import { ScrollReveal } from "@/components/motion/scroll-reveal";
 import { publicMetadata } from "@/lib/public-metadata";
 import Link from "next/link";
 import { Search } from "lucide-react";

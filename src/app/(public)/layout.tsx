@@ -6,7 +6,7 @@ import { fieldScopeClassName } from "@/components/shared/field-styles";
 import "../public-foundation.css";
 import { Header } from "@/components/layout/header";
 
-import { PageReveal } from "@/components/layout/page-entrance";
+import { PageReveal } from "@/components/layout/page-reveal";
 import { Footer } from "@/components/layout/footer";
 
 export default function SiteLayout({

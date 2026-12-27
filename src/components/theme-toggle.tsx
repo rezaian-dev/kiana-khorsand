@@ -50,7 +50,7 @@ export function ThemeToggle({
       onClick={() => setTheme(dark ? "light" : "dark")}
       className={`${
         className ||
-        "border-line bg-surface text-fg grid h-11 w-11 place-items-center rounded-full border shadow-[var(--shadow-soft)] transition-transform duration-300 hover:-translate-y-0.5"
+        "border-line bg-surface text-fg grid size-11 place-items-center rounded-full border shadow-(--shadow-soft) transition-transform duration-300 hover:-translate-y-0.5"
       } ${publicIcon ? "group/theme" : ""}`}
     >
       {dark ? (
